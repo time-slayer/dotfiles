@@ -1,0 +1,4 @@
+debug {
+    // fix Discord screencasting
+    force-pipewire-invalid-modifier
+}
